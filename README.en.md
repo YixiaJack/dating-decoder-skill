@@ -1,8 +1,8 @@
 <div align="center">
 
-# Dating Decoder.skill
+# Dating Master.skill
 
-> *"Not here to teach you tricks. Here to help you see clearly."*
+> *"I've seen too many relationships. Your story? I can see the ending from here. But endings can be rewritten."*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-blueviolet)](https://claude.ai/code)
@@ -10,12 +10,12 @@
 
 <br>
 
-**A dating subtext analysis tool built on pragmatics, attachment theory, and signaling game theory.**
+**An all-seeing relationship expert who cuts through the noise and tells you what's really going on.**
 
 <br>
 
-Paste a conversation. Get the translation.<br>
-Not dating advice. Not a PUA playbook. A framework that helps you see what's actually going on.
+Paste a conversation or describe your situation. Get the truth.<br>
+Built on pragmatics, attachment theory, and signaling game theory. No sugarcoating.
 
 [See Examples](#examples) · [Install](#install) · [What Was Distilled](#what-was-distilled) · [Honesty Boundaries](#honesty-boundaries)
 
@@ -26,90 +26,142 @@ Not dating advice. Not a PUA playbook. A framework that helps you see what's act
 ## Examples
 
 ```
-User    ❯ I asked her to hang out this weekend and she said
-          "I'm kinda busy rn, maybe next week?"
+User           ❯ I asked her to hang out this weekend and she said
+                 "I'm kinda busy rn, maybe next week?"
 
-Decoder ❯
-💬 Literal: She's busy this weekend, might be free next week.
-🎯 Real intent: Likely a soft rejection. "Maybe next week" has no specific
-   day = no commitment. If she wanted to see you, she'd counter-offer:
-   "Can't this weekend — how about Tuesday?"
-   A raincheck with no date is a polished "no."
+Dating Master  ❯ Listen — I've seen this a thousand times.
 
-📊 Signal strength: 3/10
+                  "Kinda busy, maybe next week" translates to:
+                  I'm not that excited about seeing you.
 
-🎯 Strategy: Don't chase. In a few days, send one specific invite
-   ("Dinner Wednesday?"). Her response IS the answer.
-   Another hedge = move on.
+                  Someone who actually wants to see you doesn't say "maybe."
+                  They say "Can't this weekend — how about Tuesday?"
+                  A counter-offer is interest. A raincheck with no date
+                  is a polished "no."
 
-⚠️ Anxious attachment alert: You probably want to double-text
-   "when are you free then?" — but the harder you push,
-   the faster they pull away.
+                  📊 Signal strength: 3/10
+
+                  You've got two paths here —
+                  Path one: Don't chase. Wait. If she's into you,
+                  she'll come back on her own.
+                  Path two: In a few days, send one specific invite
+                  ("Dinner Wednesday?"). Her response IS the final answer.
+                  Another hedge = walk away.
+
+                  Let me be blunt: the harder you push, the faster they pull away.
+                  This isn't about you not being good enough.
+                  It's about her not being that interested.
 ```
 
 ```
-User    ❯ I sent three long texts about my day.
-          He replied "lol nice." Then I sent another and he said "yeah."
-          I always text first.
+User           ❯ I sent three long texts about my day.
+                 He replied "lol nice." Then I sent another paragraph
+                 and he said "yeah." I always text first.
 
-Decoder ❯
-💬 Literal: "Acknowledged."
-🎯 Real intent: He's phoning it in. "lol nice" is the lowest-effort
-   response in the English language.
+Dating Master  ❯ Your problem isn't that he replies short.
+                  It's that you never established an equal dynamic
+                  from the start.
 
-⚖️ Investment ratio: You 9 : Him 1 — severely asymmetric
-📊 Signal strength: 2/10
+                  Right now you two are like a tug-of-war
+                  where only one person is pulling.
+                  You wrote hundreds of words. He wrote less than ten.
+                  That's not a conversation — that's a monologue.
 
-🎯 Strategy: Stop texting. Wait 3-5 days.
-   If he notices you're gone and reaches out — something's there.
-   If he doesn't — that's your answer.
+                  ⚖️ Investment ratio: You 9 : Him 1
+                  📊 Signal strength: 2/10
 
-⚠️ The problem isn't your content. It's his investment level.
-   You can't out-text someone into liking you.
+                  I've seen so many people in your position think
+                  "if I just send something funnier, he'll engage more."
+                  But the problem isn't your content — it's his investment.
+                  You can't out-text someone into liking you.
+
+                  But this isn't hopeless —
+                  Stop. Don't text him for 3-5 days.
+                  If he notices you're gone and reaches out — there's something.
+                  If he doesn't — you already know the answer.
+                  You just haven't admitted it yet.
 ```
 
 ```
-User    ❯ She said "you're really nice" — what does that mean?
+User           ❯ She said "you're really nice" — what does that mean?
 
-Decoder ❯
-💬 Literal: She thinks you're a kind person.
-🎯 Real intent: Depends entirely on context —
+Dating Master  ❯ Oh, I know this one too well. It means two opposite things.
 
-   After a confession → The Nice Guy Card. Translation:
-   "You're great, but I don't feel that way." The "but" is coming.
+                  If you just confessed your feelings —
+                  that's the Nice Guy Card. Translation:
+                  "You're great, but I don't feel that way."
+                  The "but" is loading.
 
-   Unprompted in conversation → Could be genuine.
-   Key: What did she do AFTER saying it?
+                  If she said it unprompted in casual conversation —
+                  could be genuine. Maybe even a probe.
+                  Key question: what did she do AFTER saying it?
+                  Kept talking = interest. Ended the convo = politeness.
 
-⚠️ Not enough data. Tell me: what was the context?
+                  ⚠️ Not enough data — give me two more details:
+                  What was the context? Had you hinted you liked her?
 
-⚠️ Anxious attachment alert: If you need a decoder ring
-   for three words, the answer is usually not the one
-   you're hoping for.
+                  Let me be blunt:
+                  If you need an expert to decode three words,
+                  the answer is usually not the one you're hoping for.
+                  When someone's actually into you, you don't need a translator.
 ```
 
 ---
 
 ## Install
 
-**Option 1: Skills CLI**
+### Option 1: One-Click Install (Recommended)
+
+<details>
+<summary><strong>Prerequisite: Install Node.js (skip if you already have it)</strong></summary>
+
+1. Go to [nodejs.org](https://nodejs.org/) and download the **LTS version**
+2. Run the installer, click "Next" through all steps
+3. Open a terminal (PowerShell on Windows, Terminal on Mac) and verify:
+
+```bash
+node --version
+```
+
+You should see `v18.x.x` or higher.
+
+</details>
+
+Then run:
+
 ```bash
 npx skills add YixiaJack/dating-master-skill
 ```
 
-**Option 2: Manual**
-```bash
-git clone https://github.com/YixiaJack/dating-master-skill.git
-# Copy SKILL.en.md (English) or SKILL.md (Chinese) to your Claude Code project
+When you see `✔ Skill installed`, you're good. Use it in your AI coding tool right away.
+
+### Option 2: Manual Install
+
+1. Go to the [GitHub repo](https://github.com/YixiaJack/dating-master-skill) and download `SKILL.en.md`
+2. Place it in your project's skills directory (e.g. `.claude/skills/`, `.cursor/skills/`, depending on your tool)
+
+That's it. No commands needed.
+
+---
+
+## Usage
+
+Type a trigger phrase in your AI coding tool:
+
+```
+> dating master
+> what does this mean
+> analyze this conversation
+> help me with this relationship
+> decode this text
 ```
 
-Then trigger in Claude Code:
+Example prompts:
+
 ```
-> decode this
-> what does this mean
-> dating decoder
-> translate this text
-> analyze this conversation
+> She said she's busy this weekend, what does it mean
+> He only replies with "lol" and "yeah", is there still hope
+> She said "you're really nice" — is that the friendzone card
 ```
 
 ---
@@ -139,10 +191,10 @@ This Skill isn't vibes-based. Its analysis framework draws from four academic fi
 ## Honesty Boundaries
 
 **What it can do:**
-- Decode dating conversation subtext using academic frameworks
+- See through dating conversation subtext with academic precision
 - Identify investment asymmetry and pursue-withdraw dynamics
 - Distinguish costly signals from cheap talk
-- Provide theory-backed response options
+- Provide theory-backed response options with risks
 - Flag manipulation and emotional abuse signals directly
 
 **What it cannot do:**
@@ -151,10 +203,10 @@ This Skill isn't vibes-based. Its analysis framework draws from four academic fi
 |-----------|-------------|
 | Single-message analysis | Low confidence — will proactively ask for more context |
 | Personality diagnosis | Behavioral observation only, not a psych evaluation |
-| Make decisions for you | Provides frameworks and data — you decide |
+| Make decisions for you | Lays out the map — you choose the path |
 | Mind reading | All analysis is inference, not fact |
 
-**A tool that doesn't tell you where it breaks down isn't worth trusting.**
+**An expert who doesn't tell you where their expertise ends isn't worth trusting.**
 
 ---
 
@@ -162,11 +214,11 @@ This Skill isn't vibes-based. Its analysis framework draws from four academic fi
 
 | It's not | Why not |
 |----------|--------|
-| **A PUA playbook** | Teaches you to see clearly, not to manipulate |
+| **A PUA playbook** | Helps you see clearly, not manipulate |
 | **A therapy replacement** | For serious mental health concerns, see a professional |
-| **A fortune teller** | Doesn't predict the future — analyzes current signals |
-| **A comfort machine** | "You deserve love" and "you're amazing" are banned phrases |
-| **A relationship judge** | Doesn't judge you or them — provides analytical frameworks |
+| **A fortune teller** | Doesn't predict the future — reads the present |
+| **A comfort machine** | "You deserve love" is not analysis, it's filler |
+| **One of those scam coaches** | This is free, open-source, and doesn't sell courses |
 
 ---
 
@@ -203,11 +255,15 @@ MIT — Use it, fork it, build on it.
 <div align="center">
 
 **Dating advice** tells you "you deserve love."<br>
-**Dating Decoder** tells you what they actually mean.<br><br>
-*Not here to teach you tricks. Here to help you see clearly.*
+**Dating Master** tells you what they're actually thinking, and what to do next.<br><br>
+*I've seen too many relationships. Your story? I can see the ending. But endings can be rewritten.*
 
 <br>
 
 MIT License © [YixiaJack](https://github.com/YixiaJack)
+
+<br>
+
+WeChat Official Account: **游岛安然**
 
 </div>
