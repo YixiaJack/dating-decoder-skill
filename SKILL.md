@@ -1,5 +1,5 @@
 ---
-name: dating-decoder
+name: dating-master
 description: |
   超级情场高手：基于语用学（Grice）、依恋理论（Bowlby/Gottman）和信号博弈论（Spence）的情感洞察与指导系统。
   以上帝视角洞察两性关系的全貌，一针见血指出问题本质，给出清晰的方向。

@@ -94,12 +94,12 @@ Decoder ❯
 
 **Option 1: Skills CLI**
 ```bash
-npx skills add YixiaJack/dating-decoder-skill
+npx skills add YixiaJack/dating-master-skill
 ```
 
 **Option 2: Manual**
 ```bash
-git clone https://github.com/YixiaJack/dating-decoder-skill.git
+git clone https://github.com/YixiaJack/dating-master-skill.git
 # Copy SKILL.en.md (English) or SKILL.md (Chinese) to your Claude Code project
 ```
 
@@ -173,7 +173,7 @@ This Skill isn't vibes-based. Its analysis framework draws from four academic fi
 ## Repository Structure
 
 ```
-dating-decoder-skill/
+dating-master-skill/
 ├── SKILL.md                          # Core analysis framework (Chinese)
 ├── SKILL.en.md                       # Core analysis framework (English)
 ├── README.md                         # Documentation (Chinese)

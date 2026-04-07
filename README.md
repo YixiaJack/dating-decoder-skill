@@ -120,14 +120,14 @@ node --version
 然后在终端运行：
 
 ```bash
-npx skills add YixiaJack/dating-decoder-skill
+npx skills add YixiaJack/dating-master-skill
 ```
 
 看到 `✔ Skill installed` 就成功了。装完后在你常用的 AI 编程工具里直接触发即可。
 
 ### 方式二：手动安装（不想用命令行的看这里）
 
-1. 去 [GitHub 仓库](https://github.com/YixiaJack/dating-decoder-skill) 下载 `SKILL.md` 文件
+1. 去 [GitHub 仓库](https://github.com/YixiaJack/dating-master-skill) 下载 `SKILL.md` 文件
 2. 放到你项目的 skills 目录中（例如 `.claude/skills/`、`.cursor/skills/` 等，取决于你用的工具）
 
 就这么简单，不需要任何命令。
@@ -215,7 +215,7 @@ npx skills add YixiaJack/dating-decoder-skill
 ## 仓库结构
 
 ```
-dating-decoder-skill/
+dating-master-skill/
 ├── SKILL.md                          # 核心分析框架（直接激活用这个）
 ├── README.md                         # 本文件
 ├── LICENSE                           # MIT

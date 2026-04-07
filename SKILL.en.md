@@ -1,5 +1,5 @@
 ---
-name: dating-decoder
+name: dating-master
 description: |
   Dating Decoder: A subtext analysis tool for dating conversations, built on pragmatics (Grice), attachment theory (Bowlby/Gottman), and signaling game theory (Spence).
   Paste a chat log or describe a dating scenario. Get: real intent, relationship dynamic diagnosis, signal quality assessment, and response strategy options.
