@@ -2,6 +2,8 @@
 
 # 约会翻译器.skill
 
+**[English Version](README.en.md)**
+
 > *「不是教你套路，是帮你看清楚。」*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
