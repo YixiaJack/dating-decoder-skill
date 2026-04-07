@@ -1,6 +1,6 @@
 <div align="center">
 
-# 约会废话翻译器.skill
+# 约会翻译器.skill
 
 > *「不是教你套路，是帮你看清楚。」*
 
